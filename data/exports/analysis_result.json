@@ -1,0 +1,382 @@
+{
+    "metrics": {
+        "total_users": 1407580,
+        "average_events_per_user": 1.96,
+        "total_events": 2755641,
+        "purchase_users": 11719,
+        "conversion_rate": 0.833,
+        "total_sessions": 1761675,
+        "average_session_duration_seconds": 247.93
+    },
+    "tables": {
+        "event_distribution": {
+            "view": {
+                "count": 2664218,
+                "percentage": 96.68
+            },
+            "addtocart": {
+                "count": 68966,
+                "percentage": 2.5
+            },
+            "transaction": {
+                "count": 22457,
+                "percentage": 0.81
+            }
+        },
+        "active_hours": {
+            "0": 144278,
+            "1": 140673,
+            "2": 145854,
+            "3": 150831,
+            "4": 147153,
+            "5": 119558,
+            "6": 76965,
+            "7": 43936,
+            "8": 25304,
+            "9": 17905,
+            "10": 16405,
+            "11": 20328,
+            "12": 31479,
+            "13": 51084,
+            "14": 81813,
+            "15": 129074,
+            "16": 161755,
+            "17": 179611,
+            "18": 181166,
+            "19": 183324,
+            "20": 187890,
+            "21": 184272,
+            "22": 175931,
+            "23": 159052
+        },
+        "top_selling_items": {
+            "461686": {
+                "views": 2538,
+                "add_to_cart": 304,
+                "sales": 133,
+                "conversion_rate": 5.24
+            },
+            "119736": {
+                "views": 752,
+                "add_to_cart": 44,
+                "sales": 97,
+                "conversion_rate": 12.9
+            },
+            "213834": {
+                "views": 293,
+                "add_to_cart": 17,
+                "sales": 92,
+                "conversion_rate": 31.4
+            },
+            "7943": {
+                "views": 1346,
+                "add_to_cart": 97,
+                "sales": 46,
+                "conversion_rate": 3.42
+            },
+            "312728": {
+                "views": 947,
+                "add_to_cart": 161,
+                "sales": 46,
+                "conversion_rate": 4.86
+            },
+            "445351": {
+                "views": 939,
+                "add_to_cart": 89,
+                "sales": 45,
+                "conversion_rate": 4.79
+            },
+            "48030": {
+                "views": 986,
+                "add_to_cart": 95,
+                "sales": 41,
+                "conversion_rate": 4.16
+            },
+            "248455": {
+                "views": 575,
+                "add_to_cart": 52,
+                "sales": 38,
+                "conversion_rate": 6.61
+            },
+            "420960": {
+                "views": 795,
+                "add_to_cart": 60,
+                "sales": 38,
+                "conversion_rate": 4.78
+            },
+            "17478": {
+                "views": 631,
+                "add_to_cart": 72,
+                "sales": 37,
+                "conversion_rate": 5.86
+            }
+        },
+        "top_viewed_items": {
+            "187946": {
+                "views": 3410,
+                "add_to_cart": 2,
+                "sales": 0,
+                "conversion_rate": 0.0
+            },
+            "461686": {
+                "views": 2538,
+                "add_to_cart": 304,
+                "sales": 133,
+                "conversion_rate": 5.24
+            },
+            "5411": {
+                "views": 2325,
+                "add_to_cart": 9,
+                "sales": 0,
+                "conversion_rate": 0.0
+            },
+            "370653": {
+                "views": 1854,
+                "add_to_cart": 0,
+                "sales": 0,
+                "conversion_rate": 0.0
+            },
+            "219512": {
+                "views": 1740,
+                "add_to_cart": 48,
+                "sales": 12,
+                "conversion_rate": 0.69
+            },
+            "298009": {
+                "views": 1642,
+                "add_to_cart": 0,
+                "sales": 0,
+                "conversion_rate": 0.0
+            },
+            "96924": {
+                "views": 1633,
+                "add_to_cart": 0,
+                "sales": 0,
+                "conversion_rate": 0.0
+            },
+            "309778": {
+                "views": 1565,
+                "add_to_cart": 48,
+                "sales": 15,
+                "conversion_rate": 0.96
+            },
+            "257040": {
+                "views": 1531,
+                "add_to_cart": 89,
+                "sales": 27,
+                "conversion_rate": 1.76
+            },
+            "384302": {
+                "views": 1528,
+                "add_to_cart": 65,
+                "sales": 15,
+                "conversion_rate": 0.98
+            }
+        },
+        "forecast_confidence": {
+            "461686": {
+                "confidence": 99.7
+            },
+            "334401": {
+                "confidence": 98.71
+            },
+            "213834": {
+                "confidence": 100
+            },
+            "119736": {
+                "confidence": 100
+            },
+            "312728": {
+                "confidence": 99.1
+            },
+            "320130": {
+                "confidence": 99.09
+            },
+            "174489": {
+                "confidence": 98.33
+            },
+            "153778": {
+                "confidence": 98.14
+            },
+            "132683": {
+                "confidence": 98.78
+            },
+            "138427": {
+                "confidence": 98.71
+            }
+        },
+        "market_forecast": {
+            "461686": {
+                "last_ema": 0.9,
+                "trend": 0.0059,
+                "forecast_day_1": 1.56,
+                "forecast_day_2": 1.56,
+                "forecast_day_3": 1.57
+            },
+            "334401": {
+                "last_ema": 0.54,
+                "trend": 0.0162,
+                "forecast_day_1": 0.95,
+                "forecast_day_2": 0.97,
+                "forecast_day_3": 0.98
+            },
+            "213834": {
+                "last_ema": 1.37,
+                "trend": 0.0002,
+                "forecast_day_1": 0.97,
+                "forecast_day_2": 0.97,
+                "forecast_day_3": 0.97
+            },
+            "119736": {
+                "last_ema": 0.28,
+                "trend": -0.0017,
+                "forecast_day_1": 0.63,
+                "forecast_day_2": 0.63,
+                "forecast_day_3": 0.63
+            },
+            "312728": {
+                "last_ema": 0.08,
+                "trend": 0.0046,
+                "forecast_day_1": 0.52,
+                "forecast_day_2": 0.53,
+                "forecast_day_3": 0.53
+            },
+            "320130": {
+                "last_ema": 0.29,
+                "trend": 0.0025,
+                "forecast_day_1": 0.51,
+                "forecast_day_2": 0.52,
+                "forecast_day_3": 0.52
+            },
+            "174489": {
+                "last_ema": 0.15,
+                "trend": 0.0092,
+                "forecast_day_1": 0.48,
+                "forecast_day_2": 0.49,
+                "forecast_day_3": 0.5
+            },
+            "153778": {
+                "last_ema": 0.23,
+                "trend": 0.0089,
+                "forecast_day_1": 0.43,
+                "forecast_day_2": 0.44,
+                "forecast_day_3": 0.45
+            },
+            "132683": {
+                "last_ema": 0.02,
+                "trend": 0.0068,
+                "forecast_day_1": 0.38,
+                "forecast_day_2": 0.39,
+                "forecast_day_3": 0.39
+            },
+            "138427": {
+                "last_ema": 0.23,
+                "trend": 0.0034,
+                "forecast_day_1": 0.36,
+                "forecast_day_2": 0.37,
+                "forecast_day_3": 0.37
+            }
+        },
+        "declining_products": {},
+        "forecast_summary": {
+            "predicted_top_product": 461686,
+            "predicted_products": 10,
+            "declining_products": 0,
+            "average_forecast_day3": 0.69
+        },
+        "forecast_score": {
+            "461686": {
+                "score": 1.57,
+                "forecast_day_3": 1.57,
+                "confidence": 99.7
+            },
+            "334401": {
+                "score": 0.97,
+                "forecast_day_3": 0.98,
+                "confidence": 98.71
+            },
+            "213834": {
+                "score": 0.97,
+                "forecast_day_3": 0.97,
+                "confidence": 100
+            },
+            "119736": {
+                "score": 0.63,
+                "forecast_day_3": 0.63,
+                "confidence": 100
+            },
+            "312728": {
+                "score": 0.53,
+                "forecast_day_3": 0.53,
+                "confidence": 99.1
+            },
+            "320130": {
+                "score": 0.52,
+                "forecast_day_3": 0.52,
+                "confidence": 99.09
+            },
+            "174489": {
+                "score": 0.49,
+                "forecast_day_3": 0.5,
+                "confidence": 98.33
+            },
+            "153778": {
+                "score": 0.44,
+                "forecast_day_3": 0.45,
+                "confidence": 98.14
+            },
+            "132683": {
+                "score": 0.39,
+                "forecast_day_3": 0.39,
+                "confidence": 98.78
+            },
+            "138427": {
+                "score": 0.37,
+                "forecast_day_3": 0.37,
+                "confidence": 98.71
+            }
+        }
+    },
+    "metadata": {},
+    "profile": {
+        "total_rows": 2755641,
+        "total_columns": 5,
+        "quality_score": 80.16,
+        "duplicate_rows": 0,
+        "missing_values": 2733184,
+        "missing_percentage": 19.84,
+        "memory_usage_mb": 244.88,
+        "columns": [
+            {
+                "name": "timestamp",
+                "data_type": "datetime64[ms]",
+                "missing_values": 0,
+                "unique_values": 2750455
+            },
+            {
+                "name": "user_id",
+                "data_type": "int64",
+                "missing_values": 0,
+                "unique_values": 1407580
+            },
+            {
+                "name": "event",
+                "data_type": "str",
+                "missing_values": 0,
+                "unique_values": 3
+            },
+            {
+                "name": "item_id",
+                "data_type": "int64",
+                "missing_values": 0,
+                "unique_values": 235061
+            },
+            {
+                "name": "transaction_id",
+                "data_type": "float64",
+                "missing_values": 2733184,
+                "unique_values": 17672
+            }
+        ]
+    }
+}
